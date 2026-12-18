@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>嫰虎白馒头_手工老面白馒头_每日现蒸馒头</title>
+<meta name="description" content="嫰虎白馒头坚持老面发酵手工揉制，每日凌晨现蒸，提供原味、杂粮、红糖等多种白馒头，适合早餐与家庭囤货，同城配送。">
+<meta name="keywords" content="嫰虎白馒头,手工白馒头,老面馒头,每日现蒸,早餐主食">
+<meta name="author" content="嫰虎白馒头">
+<meta property="og:title" content="嫰虎白馒头_手工老面白馒头_每日现蒸馒头">
+<meta property="og:description" content="嫰虎白馒头坚持老面发酵手工揉制，每日凌晨现蒸，口感松软有嚼劲，适合早餐与家庭囤货。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.nenhu-baomantou.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "嫰虎白馒头",
+  "alternateName": "嫩虎白馒头",
+  "description": "嫰虎白馒头是一间专注老面发酵与手工揉制的中式面点品牌，每日现蒸白馒头，服务家庭早餐与日常主食需求。",
+  "slogan": "一笼白馒头，一日好晨光",
+  "foundingDate": "2014",
+  "url": "https://www.nenhu-baomantou.example/",
+  "logo": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=200&q=60",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "addressRegion": "浙江"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "2860"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f5f8b;
+    --brand-2:#2f7fb2;
+    --brand-soft:#e8f1f7;
+    --accent:#d98b3a;
+    --ink:#1c2a35;
+    --ink-2:#4a5b68;
+    --line:#dbe4ea;
+    --bg:#f6f9fb;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 6px 24px rgba(31,95,139,.10);
+    --shadow-hover:0 14px 34px rgba(31,95,139,.18);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  h1,h2,h3{line-height:1.35;color:var(--ink);}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+  .skip:focus{left:1rem;top:1rem;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--brand);}
+  .logo .mark{
+    width:38px;height:38px;border-radius:12px;
+    background:linear-gradient(150deg,var(--brand-2),var(--brand));
+    color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+    box-shadow:0 4px 12px rgba(31,95,139,.28);flex:none;
+  }
+  nav.primary ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;}
+  nav.primary a{
+    display:block;padding:.5rem .8rem;border-radius:999px;
+    color:var(--ink-2);font-size:.95rem;font-weight:600;
+  }
+  nav.primary a:hover,nav.primary a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+  nav.primary a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+  .burger{
+    display:none;background:#fff;border:1px solid var(--line);border-radius:12px;
+    width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--brand);position:relative;}
+  .burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);}
+  .burger span::before{top:-6px;}
+  .burger span::after{top:6px;}
+  .burger:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(1200px 420px at 12% 0%, rgba(47,127,178,.18), transparent 60%),
+      radial-gradient(900px 380px at 88% 10%, rgba(217,139,58,.16), transparent 60%),
+      linear-gradient(180deg,#ffffff,var(--bg));
+    padding:3.2rem 0 2.6rem;
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+  .eyebrow{
+    display:inline-block;background:var(--brand-soft);color:var(--brand);
+    font-size:.85rem;font-weight:700;padding:.3rem .85rem;border-radius:999px;
+    letter-spacing:.04em;margin-bottom:1rem;
+  }
+  h1{font-size:clamp(1.9rem,4vw,2.9rem);margin:0 0 1rem;}
+  h1 em{font-style:normal;color:var(--brand);}
+  .lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.6rem;max-width:56ch;}
+  .btns{display:flex;flex-wrap:wrap;gap:.8rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.78rem 1.4rem;border-radius:999px;font-weight:700;font-size:.98rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,139,.26);}
+  .btn-primary:hover{background:#164a6d;transform:translateY(-2px);text-decoration:none;}
+  .btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--brand-2);background:var(--brand-soft);transform:translateY(-2px);text-decoration:none;}
+  .btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:3px;}
+  .hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;}
+  .hero-stats div{min-width:96px;}
+  .hero-stats strong{display:block;font-size:1.4rem;color:var(--brand);}
+  .hero-stats span{font-size:.85rem;color:var(--ink-2);}
+
+  /* sections */
+  section.block{padding:3.2rem 0;}
+  section.block.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .sec-head{max-width:720px;margin-bottom:1.8rem;}
+  .sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;}
+  .sec-head p{color:var(--ink-2);margin:0;}
+  .kicker{font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;display:block;margin-bottom:.4rem;}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:var(--shadow);
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd6e6;}
+  .card h3{margin:0 0 .6rem;font-size:1.08rem;}
+  .card p{margin:0;color:var(--ink-2);font-size:.95rem;}
+  .icon{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.9rem;font-size:1rem;
+  }
+
+  /* product filter */
+  .filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center;}
+  .chip{
+    padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);
+    background:#fff;color:var(--ink-2);font-size:.9rem;font-weight:600;cursor:pointer;
+    transition:all .16s ease;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+  .search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem;}
+  .search-row input{
+    flex:1 1 220px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+    font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+  }
+  .search-row input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2);}
+  .products{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .product{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+  }
+  .product:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+  .product img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+  .product .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .product h3{margin:0;font-size:1.02rem;}
+  .product .tag{font-size:.76rem;font-weight:700;color:var(--brand);background:var(--brand-soft);padding:.15rem .6rem;border-radius:999px;align-self:flex-start;}
+  .product p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1;}
+  .price{font-weight:800;color:var(--accent);}
+  .product .acts{display:flex;gap:.5rem;margin-top:.2rem;}
+  .mini{
+    flex:1;padding:.5rem .6rem;border-radius:10px;border:1px solid var(--line);background:#fff;
+    font-size:.85rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;
+    transition:all .16s ease;
+  }
+  .mini:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft);}
+  .mini[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .mini:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+  .empty{
+    grid-column:1/-1;text-align:center;color:var(--ink-2);border:1px dashed var(--line);
+    border-radius:var(--radius);padding:2.4rem 1rem;background:#fff;
+  }
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s;}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative;}
+  .step::before{
+    counter-increment:s;content:counter(s,decimal-leading-zero);
+    font-size:.78rem;font-weight:800;letter-spacing:.1em;color:var(--accent);
+  }
+  .step h3{margin:.5rem 0 .5rem;font-size:1rem;}
+  .step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+  /* story */
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+  .story-media{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+  .story-media img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .story h2{font-size:clamp(1.4rem,2.4vw,1.95rem);}
+  .story p{color:var(--ink-2);}
+  .quote{
+    border-left:4px solid var(--brand-2);padding:.8rem 1.1rem;background:var(--brand-soft);
+    border-radius:0 12px 12px 0;color:var(--brand);font-weight:600;font-size:.96rem;
+  }
+
+  /* faq */
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+    margin-bottom:.8rem;
+  }
+  details[open]{border-color:#bcd6e6;box-shadow:var(--shadow);}
+  summary{
+    cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;
+    justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";color:var(--brand);font-size:1.25rem;font-weight:700;transition:transform .2s ease;}
+  details[open] summary::after{transform:rotate(45deg);}
+  summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:8px;}
+  details p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem;}
+
+  /* news list */
+  .news{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .news article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;}
+  .news img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .news .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .news h3{margin:0;font-size:1rem;}
+  .news time{font-size:.8rem;color:var(--ink-2);}
+  .news p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1;}
+  .like-row{display:flex;align-items:center;gap:.7rem;margin-top:.4rem;}
+  .like{
+    display:inline-flex;align-items:center;gap:.4rem;padding:.42rem .85rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.85rem;font-weight:700;
+    cursor:pointer;font-family:inherit;transition:all .16s ease;
+  }
+  .like:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft);}
+  .like[aria-pressed="true"]{background:#fdeee0;border-color:#f0c08d;color:#a9661f;}
+  .like:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+
+  /* cta */
+  .cta{
+    background:linear-gradient(135deg,var(--brand),#2f7fb2);
+    color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;
+    box-shadow:0 18px 44px rgba(31,95,139,.3);
+  }
+  .cta h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.4rem,2.6vw,1.95rem);}
+  .cta p{color:rgba(255,255,255,.9);max-width:64ch;margin:0 auto 1.6rem;}
+  .cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5);}
+  .cta .btn-ghost:hover{background:rgba(255,255,255,.24);}
+  .cta .btn-primary{background:#fff;color:var(--brand);box-shadow:0 8px 20px rgba(0,0,0,.18);}
+  .cta .btn-primary:hover{background:#eef5fa;color:var(--brand);}
+
+  /* footer */
+  footer.site{background:#15394f;color:#c9dbe6;padding:2.6rem 0 1.6rem;margin-top:3rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  footer.site h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+  footer.site p,footer.site li{font-size:.9rem;color:#a9c2d1;}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+  footer.site a{color:#c9dbe6;}
+  footer.site a:hover{color:#fff;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fb0c2;}
+
+  /* floating */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;font-weight:800;
+    box-shadow:0 10px 24px rgba(31,95,139,.34);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:120;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);}
+  .to-top:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+
+  /* dialog */
+  dialog{border:none;border-radius:18px;padding:1.6rem;max-width:min(520px,92vw);box-shadow:0 24px 60px rgba(21,57,79,.35);color:var(--ink);}
+  dialog::backdrop{background:rgba(21,57,79,.5);backdrop-filter:blur(2px);}
+  dialog h3{margin:0 0 .6rem;font-size:1.15rem;}
+  dialog p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem;}
+  dialog pre{
+    background:var(--brand-soft);border-radius:12px;padding:.8rem 1rem;font-size:.82rem;
+    white-space:pre-wrap;color:var(--brand);margin:0 0 1rem;font-family:ui-monospace,Menlo,Consolas,monospace;
+  }
+  .dialog-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:#15394f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+    font-weight:600;opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:200;
+    box-shadow:0 12px 30px rgba(21,57,79,.35);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .grid-3,.products,.news{grid-template-columns:repeat(2,1fr);}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .hero-grid{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .burger{display:flex;}
+    nav.primary{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      display:none;padding:.6rem 4vw 1rem;
+      box-shadow:0 12px 24px rgba(31,95,139,.12);
+    }
+    nav.primary.open{display:block;}
+    nav.primary ul{flex-direction:column;gap:.2rem;}
+    nav.primary a{padding:.7rem .9rem;border-radius:12px;}
+    .hero{padding:2.2rem 0 2rem;}
+    .hero-stats{gap:1rem;}
+    section.block{padding:2.4rem 0;}
+    .grid-3,.grid-2,.products,.news,.steps,.story-grid{grid-template-columns:1fr;}
+    .cta{padding:2rem 1.2rem;border-radius:18px;}
+    .foot-grid{grid-template-columns:1fr;}
+    .logo{font-size:1.05rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="嫰虎白馒头 首页">
+      <span class="mark" aria-hidden="true">嫰虎</span>
+      <span>嫰虎白馒头</span>
+    </a>
+    <nav class="primary" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌匠心</a></li>
+        <li><a href="#products">今日馒头</a></li>
+        <li><a href="#craft">工艺四步</a></li>
+        <li><a href="#story">老面故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#news">馒头资讯</a></li>
+        <li><a href="#contact">订购咨询</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="nav">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">每日凌晨现蒸 · 老面发酵 12 小时</span>
+        <h1>嫰虎白馒头，让<em>一口扎实麦香</em>回到早餐桌</h1>
+        <p class="lead">嫰虎白馒头坚持老面引子发酵、手工揉制、柴火竹笼蒸制。没有多余添加剂，只把面粉、水、酵母与时间揉进一团面里。掀笼那一刻的洁白与麦香，是很多家庭熟悉的清晨味道。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#products">查看今日馒头</a>
+          <a class="btn btn-ghost" href="#craft">了解四步工艺</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12h</strong><span>老面自然发酵</span></div>
+          <div><strong>5:00</strong><span>每日开始蒸制</span></div>
+          <div><strong>4.9<span style="font-size:.9rem">/5</span></strong><span>多年邻里口碑</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=1200&q=70" alt="刚出笼的嫰虎白馒头整齐摆放，表面洁白蓬松，冒着热气" width="1200" height="900" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Brand Craft</span>
+        <h2>嫰虎白馒头为什么坚持老面发酵</h2>
+        <p>白馒头看似简单，真正决定口感的只有几件事：面团发酵是否到位、揉面是否充分、蒸制火候是否稳。嫰虎白馒头把这些看起来费功夫的环节，一天不落地重复做。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">面</div>
+          <h3>老面引子，自然有弹性</h3>
+          <p>每日留取一份发酵好的面种作为引子，与中筋面粉、清水按比例混合，低温静置约十二小时。老面馒头组织更细腻，掰开有层层拉扯感，凉了也不容易发硬。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">揉</div>
+          <h3>手工揉制，气孔均匀</h3>
+          <p>面团要反复折叠揉压，把大而不规则的气泡揉散，形成紧密而均匀的气孔结构。嫰虎白馒头的师傅平均每笼要揉面三十分钟以上，馒头顶部才会圆润不塌。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">蒸</div>
+          <h3>竹笼蒸汽，麦香不外跑</h3>
+          <p>竹笼透气，蒸汽循环稳定，蒸出的白馒头表皮干爽不粘手。我们按批次控制蒸汽强度，避免急火导致外表起皱、内部发黏，出锅时褶皱自然舒展。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Daily Selection</span>
+        <h2>今日现蒸馒头与馒头口味筛选</h2>
+        <p>按口味标签或关键词快速查找嫰虎白馒头，所有品类均为当日现蒸，支持同城配送与门店自提。点击收藏可标记你常买的口味。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="skip" for="q">搜索馒头品类</label>
+        <input id="q" type="search" placeholder="输入关键词，如：老面、红糖、杂粮、奶香…" autocomplete="off">
+      </div>
+
+      <div class="filters" role="group" aria-label="馒头口味标签筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="原味" aria-pressed="false">原味</button>
+        <button class="chip" data-cat="老面" aria-pressed="false">老面</button>
+        <button class="chip" data-cat="杂粮" aria-pressed="false">杂粮</button>
+        <button class="chip" data-cat="红糖" aria-pressed="false">红糖</button>
+        <button class="chip" data-cat="奶香" aria-pressed="false">奶香</button>
+      </div>
+
+      <div class="products" id="productList">
+        <article class="product" data-cat="原味 老面" data-name="嫰虎原味老面白馒头">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=65" alt="嫰虎原味老面白馒头，表皮洁白细腻，掰开有拉丝组织" loading="lazy">
+          <div class="body">
+            <span class="tag">原味 · 老面</span>
+            <h3>嫰虎原味老面白馒头</h3>
+            <p>最经典的一款。只用面粉、水与老面引子，麦香干净，配豆浆、稀饭都合适。</p>
+            <span class="price">￥12 / 6 只</span>
+            <div class="acts">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" data-count="128" aria-pressed="false">赞 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="杂粮 原味" data-name="嫰虎全麦杂粮白馒头">
+          <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=800&q=65" alt="嫰虎全麦杂粮白馒头切面，能看到细密的麦麸颗粒" loading="lazy">
+          <div class="body">
+            <span class="tag">杂粮 · 原味</span>
+            <h3>嫰虎全麦杂粮白馒头</h3>
+            <p>加入全麦粉与少量燕麦麸，纤维更足，咀嚼时带轻微坚果香，适合控制主食精制度的人群。</p>
+            <span class="price">￥15 / 6 只</span>
+            <div class="acts">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" data-count="96" aria-pressed="false">赞 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="红糖 老面" data-name="嫰虎古法红糖馒头">
+          <img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&w=800&q=65" alt="嫰虎古法红糖馒头，呈浅褐色，表面有自然开裂纹理" loading="lazy">
+          <div class="body">
+            <span class="tag">红糖 · 老面</span>
+            <h3>嫰虎古法红糖馒头</h3>
+            <p>用优质红糖与老面同发，甜味来自糖本身，回甘清甜不齁，孩子和老人都爱吃。</p>
+            <span class="price">￥16 / 6 只</span>
+            <div class="acts">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" data-count="174" aria-pressed="false">赞 174</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="奶香 老面" data-name="嫰虎奶香小馒头">
+          <img src="https://images.unsplash.com/photo-1568254183919-78a4f43a2877?auto=format&fit=crop&w=800&q=65" alt="嫰虎奶香小馒头，个头小巧，适合一口一个" loading="lazy">
+          <div class="body">
+            <span class="tag">奶香 · 老面</span>
+            <h3>嫰虎奶香小馒头</h3>
+            <p>加入全脂奶粉，个头小巧方便入口，复蒸后依旧松软，是早餐桌上很好搭配的一款。</p>
+            <span class="price">￥14 / 8 只</span>
+            <div class="acts">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" data-count="88" aria-pressed="false">赞 88</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="杂粮 红糖" data-name="嫰虎黑米红糖馒头">
+          <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=800&q=65" alt="嫰虎黑米红糖馒头，紫褐色表皮，组织紧实" loading="lazy">
+          <div class="body">
+            <span class="tag">杂粮 · 红糖</span>
+            <h3>嫰虎黑米红糖馒头</h3>
+            <p>黑米粉带来柔和的紫褐色，与红糖相融，香气更厚，适合当作下午加餐主食。</p>
+            <span class="price">￥18 / 6 只</span>
+            <div class="acts">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" data-count="112" aria-pressed="false">赞 112</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="原味 老面 奶香" data-name="嫰虎双色花卷馒头">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=65" alt="嫰虎双色花卷馒头，白面与淡黄色面团交叠卷起" loading="lazy">
+          <div class="body">
+            <span class="tag">原味 · 奶香</span>
+            <h3>嫰虎双色花卷馒头</h3>
+            <p>白面团与淡黄奶香面团交卷，层次清楚，蒸后不易散层，兼顾造型与绵软口感。</p>
+            <span class="price">￥17 / 6 只</span>
+            <div class="acts">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" data-count="101" aria-pressed="false">赞 101</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的馒头，换一个关键词或选择“全部”再看看。</p>
+    </div>
+  </section>
+
+  <section class="block" id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Four Steps</span>
+        <h2>嫰虎白馒头的四个关键步骤</h2>
+        <p>从留种到出笼，一只白馒头要经过四个环环相扣的环节。每一步都有师傅亲手判断，机器代替不了经验。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>留种与发面</h3>
+          <p>取前一日留存的老面种，与面粉、水揉合，置于恒温环境自然发酵。面团的酸香与伸展性是判断是否到位的信号。</p>
+        </article>
+        <article class="step">
+          <h3>兑碱与揉压</h3>
+          <p>少量多次兑入食用碱中和酸味，同时反复折叠揉压，直到断面细腻、无大气孔，馒头的筋骨才立得住。</p>
+        </article>
+        <article class="step">
+          <h3>整形与醒发</h3>
+          <p>分剂搓圆，收口朝下，二次醒发至手指轻按缓慢回弹，面团体积约长到原来的两倍，方可入笼。</p>
+        </article>
+        <article class="step">
+          <h3>竹笼蒸制</h3>
+          <p>冷水上笼，稳定蒸汽十五分钟左右，关火后焖两分钟再开盖，避免骤冷回缩，白馒头外观光洁不塌。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="story">
+    <div class="wrap story-grid">
+      <figure class="story-media">
+        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=1000&q=65" alt="嫰虎白馒头作坊里，师傅正在案板上揉制大块老面面团" loading="lazy">
+      </figure>
+      <div class="story">
+        <span class="kicker">Our Story</span>
+        <h2>从一口石磨面粉开始的老面故事</h2>
+        <p>嫰虎白馒头最早只是街区里一间小小的蒸坊。清晨四点开灯，五点起笼，附近上早班的邻居拎着热气腾腾的纸袋赶车。后来蒸坊慢慢稳定下来，老面引子也成了每天必须照看的一件“家事”。</p>
+        <p>我们相信，白馒头这件事不需要复杂，但需要耐心。面粉选稳定的中筋小麦粉，水干净，老面每天留一点、续一点。发酵不足就等，揉面不到位就继续揉，不靠添加剂去弥补口感的缺口。</p>
+        <p class="quote">“馒头好不好，看掰开以后的那口气。气孔细、有弹性、闻着香，就是老实做出来的。”</p>
+        <p>今天的嫰虎白馒头保留了手工揉制与小批量蒸制，同时把出品流程做得更规范：每批面团记录发酵时长，每笼馒头记录出锅时间，确保送到每个家庭餐桌上的口感一致。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于嫰虎白馒头的常见问答</h2>
+        <p>整理了一些顾客常问的问题，点击展开查看详细说明。</p>
+      </div>
+      <details open>
+        <summary>嫰虎白馒头买回家后如何保存和复热？</summary>
+        <p>常温可存放半天到一天，天气炎热时建议密封冷藏，两到三天内吃完。复热时用蒸锅水开后蒸五分钟左右，或用微波炉加少量水覆盖加热三十秒，口感恢复得最好；不建议反复冷冻解冻。</p>
+      </details>
+      <details>
+        <summary>老面馒头和普通酵母馒头有什么区别？</summary>
+        <p>老面依靠留存面种中的天然菌群慢慢发酵，组织更细腻，咀嚼时有弹性，麦香层次更明显；普通酵母发酵速度更快，气味偏单纯。嫰虎白馒头采用老面为主、辅以少量酵母稳定发酵的方式，兼顾风味与出品的稳定性。</p>
+      </details>
+      <details>
+        <summary>每天什么时候可以买到刚出笼的白馒头？</summary>
+        <p>门店每日凌晨五点开始蒸制，六点后陆续出笼，上午八点到十点是最新鲜的时段。团购订单建议提前一天预订，以便安排当日的发酵与蒸制批次。</p>
+      </details>
+      <details>
+        <summary>能否按家庭需求定制馒头大小与包装？</summary>
+        <p>可以。常规有小馒头、标准馒头与大馒头三种规格，也有六只装与十只装的纸袋、盒装选择。企业团餐或节庆大量订购可提前沟通折扣与送货时间。</p>
+      </details>
+      <details>
+        <summary>嫰虎白馒头支持同城配送吗？</summary>
+        <p>支持同城常温配送，每日固定两个配送时段。配送范围内上午现蒸的馒头当日送达，包装使用透气纸袋与保温袋，避免水汽积压影响表皮口感。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="block alt" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Journal</span>
+        <h2>馒头资讯与日常记录</h2>
+        <p>记录老面发酵的小经验、季节变化对馒头口感的影响，以及嫰虎白馒头蒸坊的日常。</p>
+      </div>
+      <div class="news">
+        <article>
+          <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=65" alt="冬日的蒸笼与冒着热气的白馒头，旁边放着一碗热粥" loading="lazy">
+          <div class="body">
+            <time datetime="2026-11-28">2026年11月28日</time>
+            <h3>气温骤降时，老面发酵要多等一小时</h3>
+            <p>天气转凉后，室内温度下降，面团的发酵速度会明显放缓。嫰虎白馒头的师傅会适当延长醒发时间，并调整温水的温度，保证馒头内部组织依然是细腻均匀的状态。</p>
+            <div class="like-row">
+              <button class="like" data-count="63" aria-pressed="false">赞 63</button>
+              <button class="like copy" data-link="https://www.nenhu-baomantou.example/news/winter-ferment">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article>
+          <img src="https://images.unsplash.com/photo-1490818387583-1baba5e638af?auto=format&fit=crop&w=800&q=65" alt="早餐桌上摆着白馒头、豆浆与几样小菜" loading="lazy">
+          <div class="body">
+            <time datetime="2026-11-15">2026年11月15日</time>
+            <h3>一只白馒头的早餐搭配思路</h3>
+            <p>白馒头适合搭配豆浆、稀粥、鸡蛋与清爽小菜。嫰虎白馒头本身味道干净，不抢配菜风味，因此咸口、甜口都能搭，很适合做成家庭的固定早餐结构。</p>
+            <div class="like-row">
+              <button class="like" data-count="97" aria-pressed="false">赞 97</button>
+              <button class="like copy" data-link="https://www.nenhu-baomantou.example/news/breakfast">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article>
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=65" alt="竹蒸笼层层叠放，蒸汽从缝隙中升腾" loading="lazy">
+          <div class="body">
+            <time datetime="2026-10-30">2026年10月30日</time>
+            <h3>竹笼蒸制，为什么表皮不粘手</h3>
+            <p>竹笼的透气结构让水汽能顺着笼壁散出，馒头表面不会长时间被蒸汽包裹。嫰虎白馒头坚持使用竹笼，出笼后的白馒头干爽、有微韧表皮，复蒸后依然保持弹性。</p>
+            <div class="like-row">
+              <button class="like" data-count="54" aria-pressed="false">赞 54</button>
+              <button class="like copy" data-link="https://www.nenhu-baomantou.example/news/bamboo-steamer">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>想每天吃到刚出笼的嫰虎白馒头？</h2>
+        <p>无论是家庭日常早餐、公司团餐还是节庆礼盒，都可以先聊聊你的需求。我们按批次安排老面发酵与现蒸时间，让白馒头到手时还是温热松软的。</p>
+        <div class="btns" style="justify-content:center">
+          <a class="btn btn-primary" href="#products">先看看今日馒头</a>
+          <button class="btn btn-ghost" id="openInquiry">在线咨询</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>嫰虎白馒头</h3>
+        <p>专注老面发酵与手工揉制的中式面点蒸坊，每日现蒸白馒头，提供原味、杂粮、红糖与奶香等口味，让家庭早餐稳定又踏实。</p>
+      </div>
+      <div>
+        <h3>产品导航</h3>
+        <ul>
+          <li><a href="#products">今日馒头与筛选</a></li>
+          <li><a href="#about">品牌匠心</a></li>
+          <li><a href="#craft">工艺四步</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#story">老面故事</a></li>
+          <li><a href="#news">馒头资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与订购</h3>
+        <ul>
+          <li>门店蒸制：每日 05:00 起</li>
+          <li>配送时段：上午与傍晚两班</li>
+          <li>团购咨询：提前一日预订</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 嫰虎白馒头 · 手工老面白馒头</span>
+      <span>本页内容用于品牌展示与服务说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="inquiryDialog" aria-labelledby="inqTitle">
+  <h3 id="inqTitle">咨询嫰虎白馒头</h3>
+  <p>填写你的需求人数与口味偏好，我们会在营业时间内回复报价与配送安排。</p>
+  <pre>订购品类：原味老面白馒头 / 杂粮馒头 / 红糖馒头
+需求量：约 ______ 只
+取货或配送：门店自提 / 同城配送
+联系方式：___________</pre>
+  <div class="dialog-actions">
+    <button class="btn btn-ghost" id="closeInquiry">关闭</button>
+    <button class="btn btn-primary" id="sendInquiry">提交需求</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 产品筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var products = Array.prototype.slice.call(document.querySelectorAll('#productList .product'));
+  var q = document.getElementById('q');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var shown = 0;
+    products.forEach(function(p){
+      var cats = (p.getAttribute('data-cat') || '');
+      var name = (p.getAttribute('data-name') || '').toLowerCase();
+      var text = (p.textContent || '').toLowerCase();
+      var okCat = (currentCat === 'all') || cats.indexOf(currentCat) !== -1;
+      var okKw = !kw || name.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var ok = okCat && okKw;
+      p.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.hidden = shown > 0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      currentCat = c.getAttribute('data-cat');
+      chips.forEach(function(x){ x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  q.addEventListener('input', applyFilter);
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏，方便下次查看');
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like[data-count]').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10);
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var n = base + (on ? 0 : 1);
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = '赞 ' + n;
+      if(!on) showToast('感谢你的喜欢');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link');
+      var done = function(){ showToast('链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ fallback(link, done); });
+      }else{
+        fallback(link, done);
+      }
+    });
+  });
+  function fallback(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 咨询弹窗 */
+  var dlg = document.getElementById('inquiryDialog');
+  document.getElementById('openInquiry').addEventListener('click', function(){
+    if(dlg.showModal){ dlg.showModal(); } else { dlg.setAttribute('open',''); }
+  });
+  document.getElementById('closeInquiry').addEventListener('click', function(){
+    if(dlg.close){ dlg.close(); } else { dlg.removeAttribute('open'); }
+  });
+  document.getElementById('sendInquiry').addEventListener('click', function(){
+    if(dlg.close){ dlg.close(); } else { dlg.removeAttribute('open'); }
+    showToast('需求已提交，我们会尽快联系你');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY || window.pageYOffset;
+    toTop.classList.toggle('show', y > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
